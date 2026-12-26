@@ -1,0 +1,23 @@
+AWARE bots v2 paper-trading report  (generated 2026-12-26 11:55:03 UTC)
+Running since 2026-12-22 22:46:32 UTC  |  $1.5 per trade, fees+slippage included
+Open positions: 0
+
+[aware-follow]  every AlphaStrike signal, smart exits
+  trades 14 | wins 5 (36%) | P&L -2.04 USD on 21.00 (-9.7%) | best +0.38 worst -0.70
+  exits: flash crash x2, top holder x2, hard stop at 0.75x x2, trailing stop at 1.40x x1, no momentum after 6 min x1, trailing stop at 1.39x x1, trailing stop at 1.31x x1, trailing stop at 1.18x x1, trailing stop at 1.06x x1, trailing stop at 1.26x x1, trailing stop at 1.22x x1
+
+[aware-picky]  AlphaStrike signals that pass the sketchiness checks, smart exits
+  trades 9 | wins 3 (33%) | P&L -1.82 USD on 13.50 (-13.5%) | best +0.29 worst -0.77
+  exits: hard stop at 0.75x x3, trailing stop at 1.40x x1, flash crash x1, no momentum after 6 min x1, top holder x1, trailing stop at 1.18x x1, trailing stop at 1.21x x1
+  passed on 5 signals:
+    CATS         dumped 30% right after the post; falling since post (-24%) -> next 15 min: low 0.006x, high 1.662x, end 0.006x
+    Fuku         falling since post (-14%); more sellers than buyers (710 vs 469) -> next 15 min: low 0.825x, high 2.255x, end 1.263x
+    cracker      one wallet holds 14%; top 10 wallets hold 37% -> next 15 min: low 0.003x, high 1.866x, end 0.003x
+    STARKT       creator: creator history of rugged tokens -> next 15 min: low 1.0x, high 2.361x, end 1.841x
+    IFRG         could not verify holders (RugCheck unavailable) -> next 15 min: low 0.008x, high 1.639x, end 0.008x
+
+[self-picker]  its own picks from new pump.fun coins: natural rise, then buys the dip-and-bounce
+  trades 55 | wins 13 (24%) | P&L -17.37 USD on 82.50 (-21.0%) | best +0.75 worst -1.50
+  exits: hard stop at 0.75x x14, flash crash x12, trailing stop at 1.06x x7, trailing stop at 1.09x x3, trailing stop at 1.26x x2, trailing stop at 1.14x x2, trailing stop at 1.29x x1, trailing stop at 1.13x x1, trailing stop at 1.17x x1, trailing stop at 1.12x x1, trailing stop at 1.44x x1, trailing stop at 1.41x x1, trailing stop at 1.10x x1, trailing stop at 1.16x x1, trailing stop at 1.48x x1, trailing stop at 1.36x x1, trailing stop at 1.08x x1, trailing stop at 1.83x x1, trailing stop at 1.22x x1, trailing stop at 1.42x x1, trailing stop at 1.74x x1
+  candidates that rose naturally: 248; rejected because: big dev buy x149, dumped N% after the spike x22, creator: creator history of rugged tokens x7, one wallet holds N% x7, single holder ownership x7, top N wallets hold N% x7, N linked insider wallets x6, left the curve / no price x5
+

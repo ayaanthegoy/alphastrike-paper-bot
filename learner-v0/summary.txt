@@ -1,0 +1,6 @@
+SELF-LEARNING picker report  (generated 2026-12-26 05:31:10 UTC)
+Running since 2026-12-26 05:15:53 UTC  |  paper only, $1.5 per trade, fees+slippage included
+Coins studied: 0  |  being followed now: 3  |  model warming up (0/40 coins)
+
+LIVE paper trades: none yet (still learning)
+Open: 0, waiting for dip: 0

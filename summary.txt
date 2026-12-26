@@ -1,0 +1,30 @@
+AlphaStrike paper-trading report  (generated 2026-12-26 11:55:33 UTC)
+Running since 2026-12-19 23:53:19 UTC  |  stake $1.5 per trade per strategy
+Costs: 1.5% fee + 2.0% slippage each side, $0.02 network per tx
+Signals traded: 29  |  skipped (no price / posted while offline): 1  |  open positions: 0
+
+[quick-flip]  buys on the post, TP 1.5x / SL -30% / max 15 min
+  closed trades 29  |  wins 16 (55%)
+  total P&L -0.21 USD on 43.50 staked (-0.5%)
+  best +1.06  |  worst -1.50  |  average -0.007
+
+[double-up]  buys on the post, TP 2.0x / SL -40% / max 30 min
+  closed trades 29  |  wins 11 (38%)
+  total P&L -1.90 USD on 43.50 staked (-4.4%)
+  best +1.71  |  worst -1.50  |  average -0.066
+
+[moonshot]  buys on the post, TP 3.0x / SL -50% / max 120 min
+  closed trades 29  |  wins 4 (14%)
+  total P&L -16.49 USD on 43.50 staked (-37.9%)
+  best +3.21  |  worst -1.50  |  average -0.569
+
+[hold-5-min]  buys on the post, TP 1000x / SL -100% / max 5 min
+  closed trades 29  |  wins 14 (48%)
+  total P&L -3.55 USD on 43.50 staked (-8.2%)
+  best +1.54  |  worst -1.50  |  average -0.123
+
+[spike-rider]  buys on +30% within 60 s (watch 60 min after post), TP 1000x / SL -20% / trail -15% / max 10 min
+  closed trades 24  |  wins 2 (8%)
+  total P&L -5.10 USD on 36.00 staked (-14.2%)
+  best +0.19  |  worst -0.45  |  average -0.213
+

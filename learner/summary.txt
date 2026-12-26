@@ -1,0 +1,21 @@
+SELF-LEARNING picker report  (generated 2026-12-26 11:55:05 UTC)
+Running since 2026-12-26 05:41:44 UTC  |  paper only, $1.5 per trade, fees+slippage included
+Coins studied: 17  |  being followed now: 4  |  model warming up (17/60 coins)
+
+LIVE paper trades: 1 | wins 0 (0%) | P&L -1.06 USD on 1.50 (-71.0%)
+  OpenCollect  dip+trailwide     -71%  peak 1.38x  stop at 0.60x (peak 1.38x)
+Open: 0, waiting for dip: 0
+
+What each policy would have made per coin, averaged over all 17 coins studied (after fees):
+  dip+trailwide     -5.1%   (entered 8, win rate 38%)
+  dip+tp1.5         -7.0%   (entered 8, win rate 38%)
+  dip+trail         -7.9%   (entered 8, win rate 25%)
+  dip+tp2           -8.9%   (entered 8, win rate 25%)
+  now+tp1.5         -9.1%   (entered 17, win rate 41%)
+  dip+tp1.3        -10.0%   (entered 8, win rate 38%)
+  dip+hold5        -10.8%   (entered 8, win rate 38%)
+  now+tp1.3        -13.2%   (entered 17, win rate 35%)
+  now+trail        -21.3%   (entered 17, win rate 18%)
+  now+trailwide    -29.6%   (entered 17, win rate 18%)
+  now+hold5        -33.0%   (entered 17, win rate 18%)
+  now+tp2          -37.2%   (entered 17, win rate 12%)

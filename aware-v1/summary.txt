@@ -1,0 +1,19 @@
+AWARE bots paper-trading report  (generated 2026-12-22 22:42:35 UTC)
+Running since 2026-12-22 06:50:38 UTC  |  $1.5 per trade, fees+slippage included
+Open positions: 0
+
+[aware-follow]  every AlphaStrike signal, smart exits
+  trades 3 | wins 1 (33%) | P&L -0.79 USD on 4.50 (-17.6%) | best +0.09 worst -0.51
+  exits: top holder x1, hard stop at 0.75x x1, trailing stop at 1.21x x1
+
+[aware-picky]  AlphaStrike signals that pass the sketchiness checks, smart exits
+  trades 2 | wins 0 (0%) | P&L -1.03 USD on 3.00 (-34.2%) | best -0.47 worst -0.56
+  exits: top holder x1, hard stop at 0.75x x1
+  passed on 1 signals:
+    Galois       dumped 20% right after the post; falling since post (-14%) -> next 15 min: low 0.005x, high 1.544x, end 0.005x
+
+[self-picker]  its own picks from all new pump.fun coins, smart exits
+  trades 16 | wins 5 (31%) | P&L -3.75 USD on 24.00 (-15.6%) | best +0.25 worst -0.75
+  exits: top holder x11, trailing stop at 1.29x x1, hard stop at 0.75x x1, no momentum after 6 min x1, trailing stop at 1.15x x1, flash crash x1
+  candidates that rose naturally: 103; rejected because: big dev buy x77, one wallet holds N% x4, top N wallets hold N% x4, dropped while checking x4, single holder ownership x2, rugcheck unavailable x1, top N holders high ownership x1, no price x1, N linked insider wallets x1, creator: creator history of rugged tokens x1
+
